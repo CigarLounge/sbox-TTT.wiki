@@ -2,7 +2,7 @@ This is a general guide that outlines the process of contributing to TTT.
 
 ## What can I work on?
 
-We have an [issues page available here on GitHub](https://github.com/sbox-TTT/TTT/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) that outlines the current tasks that need to be worked on. Feel free to also contribute anything else not listed on that page if you deem it to be useful, but, understand that we will not merge every contribution.
+We have an [issues page available here on GitHub](https://github.com/sbox-TTT/TTT/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) that outlines the current tasks that need to be worked on. Feel free to also contribute anything else not listed on that page if you deem it to be useful, but, understand that we will not merge every PR.
 
 ## Code Styling
 
