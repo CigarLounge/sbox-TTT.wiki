@@ -2,7 +2,7 @@ Here are the available options for dedicated server owners. If you'd like to set
 
 ## Maps
 
-Server owners can select which maps they want in your mapvote by creating a `maps.txt` file in the `data/matt/ttt/maps.txt` folder found within s&box. The file itself should contain a map indent on every single line.
+Server owners can select which maps they want in their mapvote by creating a `maps.txt` file in the `data/matt/ttt/maps.txt` folder found within s&box. The file itself should contain a map indent on every single line.
 
 `maps.txt`
 ```
