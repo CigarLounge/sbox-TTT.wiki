@@ -9,7 +9,3 @@ Server owners can select which maps they want in their mapvote by creating a `ma
 facepunch.construct
 facepunch.flatgrass
 ```
-
-## Bans
-
-Admins can ban people via the `ttt_ban <steam_id> <minutes_ban_length> <reason>` command. These bans will be stored in `data/matt/ttt/bans.json` after the server closes.
